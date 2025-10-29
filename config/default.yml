@@ -1,0 +1,23 @@
+default:
+  width: 1024
+  height: 768
+  quality: 95
+  maintain_aspect_ratio: true
+  output_dir: ./output
+
+presets:
+  thumbnail:
+    width: 200
+    height: 200
+  hd:
+    width: 1920
+    height: 1080
+  4k:
+    width: 3840
+    height: 2160
+  fullhd:
+    width: 1920
+    height: 1080
+  icon:
+    width: 512
+    height: 512

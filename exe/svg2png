@@ -1,0 +1,6 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative '../lib/svg2png'
+
+Svg2png::CLI.start(ARGV)

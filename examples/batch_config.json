@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "input": "logo.svg",
+      "output": "output/logo.png",
+      "options": {
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "input": "icon.svg",
+      "output": "output/icon_thumbnail.png",
+      "options": {
+        "preset": "thumbnail"
+      }
+    },
+    {
+      "input": "banner.svg",
+      "output": "output/banner_hd.png",
+      "options": {
+        "preset": "hd"
+      }
+    }
+  ]
+}
